@@ -1,0 +1,15 @@
+const int countdown = 10;
+void setup()
+{
+  Serial.begin(9600);
+  Serial.println("Countdown is Starting:");
+}
+
+void loop()
+{
+  for(int i=countdown ; i>=0 ; i--){
+	Serial.println(i);
+    delay(1000);
+  }
+  while(true);
+}

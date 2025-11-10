@@ -1,0 +1,48 @@
+const int redPin = 8;
+const int greenPin = 9;
+const int yellowPin = 10;
+void setup()
+{
+  pinMode(redPin, OUTPUT);
+  pinMode(greenPin, OUTPUT);
+  pinMode(yellowPin, OUTPUT);
+  Serial.begin(9600);
+  Serial.println("enter key");
+}
+
+void loop()
+{
+  if(Serial.available()>0){
+    char input = Serial.read();
+  	digitalWrite(redPin,LOW);
+  	digitalWrite(greenPin,LOW);
+  	digitalWrite(yellowPin,LOW);
+  		if(input=='y'){
+          Serial.println("yellow on");
+          digitalWrite(yellowPin,HIGH);
+          delay(5000);
+          digitalWrite(yellowPin,LOW);
+  		}
+      else if(input=='r'){
+        	Serial.println("red on");
+            digitalWrite(redPin,HIGH);
+            delay(5000);
+            digitalWrite(redPin,LOW);
+          }
+    	else if(input=='g'){
+          	Serial.println("green on");
+            digitalWrite(greenPin,HIGH);
+            delay(5000);
+            digitalWrite(greenPin,LOW);
+          }
+    	else if(input=='b'){
+          Serial.println("green blinks");
+          for(int i= 0; i<5;i++){
+            digitalWrite(greenPin,HIGH);
+            delay(1000);
+            digitalWrite(greenPin,LOW);
+          	delay(1000);
+          }
+          }
+  }
+}

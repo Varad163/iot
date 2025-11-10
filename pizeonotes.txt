@@ -1,0 +1,79 @@
+// C++ code
+//
+
+int analog = 9;
+int notes[] = {262, 294, 330, 349, 392, 440, 494, 523}; // C D E F G A B C
+int duration = 300;  // Duration of each note (ms)
+
+void setup()
+{
+  pinMode(analog, OUTPUT);
+}
+
+void loop()
+{
+  delay(5000);
+  tone(analog, notes[0]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[1]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[2]);     // Generate frequency
+  delay(duration*10);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[1]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[2]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[3]);     // Generate frequency
+  delay(duration*2);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[2]);     // Generate frequency
+  delay(duration*4);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[1]);     // Generate frequency
+  delay(duration*4);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[6]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[1]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[0]);     // Generate frequency
+  delay(duration*6);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[4]);     // Generate frequency
+  delay(duration*12);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[3]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[5]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[4]);     // Generate frequency
+  delay(duration*2);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[3]);     // Generate frequency
+  delay(duration*4);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[2]);     // Generate frequency
+  delay(duration*4);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[1]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[3]);     // Generate frequency
+  delay(duration);            // Hold note
+  noTone(analog);             // Stop sound
+  tone(analog, notes[2]);     // Generate frequency
+  delay(duration*2);            // Hold note
+  noTone(analog);             // Stop sound
+  
+    
+  delay(3000);
+}
